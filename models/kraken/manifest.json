@@ -56,6 +56,16 @@
     {
       "id": "small",
       "label": "Small",
+      "base": "mast",
+      "model": "small-mast.kkm",
+      "ar": "small-mast-ar.glb",
+      "chart": {
+        "lengthCm": 25.9
+      }
+    },
+    {
+      "id": "small",
+      "label": "Small",
       "base": "machine",
       "model": "small-machine.kkm",
       "ar": "small-machine-ar.glb",

@@ -1,0 +1,71 @@
+{
+  "name": "CYBER TECH \u2013 Syndicate",
+  "color": "#7A48E8",
+  "defaultSize": "core-node",
+  "sizes": [
+    {
+      "id": "core-node",
+      "label": "Core Node",
+      "base": "suction",
+      "model": "core-node-suction.kkm",
+      "ar": "core-node-suction-ar.glb",
+      "chart": {
+        "lengthCm": 23.5
+      }
+    },
+    {
+      "id": "core-node",
+      "label": "Core Node",
+      "base": "flat",
+      "model": "core-node-flat.kkm",
+      "ar": "core-node-flat-ar.glb",
+      "chart": {
+        "lengthCm": 23.5
+      }
+    },
+    {
+      "id": "matrix-root",
+      "label": "Matrix Root",
+      "base": "suction",
+      "model": "matrix-root-suction.kkm",
+      "ar": "matrix-root-suction-ar.glb",
+      "chart": {
+        "lengthCm": 19.2
+      }
+    },
+    {
+      "id": "matrix-root",
+      "label": "Matrix Root",
+      "base": "flat",
+      "model": "matrix-root-flat.kkm",
+      "ar": "matrix-root-flat-ar.glb",
+      "chart": {
+        "lengthCm": 19.2
+      }
+    },
+    {
+      "id": "sub-net",
+      "label": "Sub Net",
+      "base": "standard",
+      "model": "sub-net-standard.kkm",
+      "ar": "sub-net-standard-ar.glb",
+      "chart": {
+        "lengthCm": 9.4
+      }
+    }
+  ],
+  "bases": [
+    {
+      "id": "suction",
+      "label": "Suction cup base"
+    },
+    {
+      "id": "flat",
+      "label": "Flat bottom"
+    },
+    {
+      "id": "standard",
+      "label": "Standard fit"
+    }
+  ]
+}

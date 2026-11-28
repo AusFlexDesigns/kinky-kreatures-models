@@ -1,0 +1,37 @@
+{
+  "name": "SLIME \u2013 Monster Knot",
+  "color": "#7A48E8",
+  "defaultSize": "main",
+  "sizes": [
+    {
+      "id": "main",
+      "label": "One size",
+      "base": "suction",
+      "model": "suction.kkm",
+      "ar": "suction-ar.glb",
+      "chart": {
+        "lengthCm": 19.1
+      }
+    },
+    {
+      "id": "main",
+      "label": "One size",
+      "base": "flat",
+      "model": "flat.kkm",
+      "ar": "flat-ar.glb",
+      "chart": {
+        "lengthCm": 19.1
+      }
+    }
+  ],
+  "bases": [
+    {
+      "id": "suction",
+      "label": "Suction cup base"
+    },
+    {
+      "id": "flat",
+      "label": "Flat bottom"
+    }
+  ]
+}

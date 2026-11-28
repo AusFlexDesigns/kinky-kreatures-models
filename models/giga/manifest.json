@@ -1,7 +1,7 @@
 {
   "name": "GIGA \u2013 The Dragon",
   "color": "#7A48E8",
-  "defaultSize": "small",
+  "defaultSize": "large",
   "sizes": [
     {
       "id": "small",
@@ -21,6 +21,46 @@
       "ar": "small-flat-ar.glb",
       "chart": {
         "lengthCm": 20.5
+      }
+    },
+    {
+      "id": "medium",
+      "label": "Medium",
+      "base": "suction",
+      "model": "medium-suction.kkm",
+      "ar": "medium-suction-ar.glb",
+      "chart": {
+        "lengthCm": 27.7
+      }
+    },
+    {
+      "id": "medium",
+      "label": "Medium",
+      "base": "flat",
+      "model": "medium-flat.kkm",
+      "ar": "medium-flat-ar.glb",
+      "chart": {
+        "lengthCm": 27.7
+      }
+    },
+    {
+      "id": "large",
+      "label": "Large",
+      "base": "suction",
+      "model": "large-suction.kkm",
+      "ar": "large-suction-ar.glb",
+      "chart": {
+        "lengthCm": 34.5
+      }
+    },
+    {
+      "id": "large",
+      "label": "Large",
+      "base": "flat",
+      "model": "large-flat.kkm",
+      "ar": "large-flat-ar.glb",
+      "chart": {
+        "lengthCm": 34.5
       }
     }
   ],

@@ -1,0 +1,23 @@
+{
+  "name": "HORNED DEVIL",
+  "color": "#7A48E8",
+  "defaultSize": "main",
+  "sizes": [
+    {
+      "id": "main",
+      "label": "One size",
+      "base": "vibe",
+      "model": "vibe.kkm",
+      "ar": "vibe-ar.glb",
+      "chart": {
+        "lengthCm": 9.8
+      }
+    }
+  ],
+  "bases": [
+    {
+      "id": "vibe",
+      "label": "Vibe base"
+    }
+  ]
+}

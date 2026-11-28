@@ -1,0 +1,43 @@
+{
+  "name": "KRISTAL \u2013 The Dragon Egg",
+  "color": "#7A48E8",
+  "defaultSize": "large",
+  "sizes": [
+    {
+      "id": "small",
+      "label": "Small",
+      "base": "suction",
+      "model": "small-suction.kkm",
+      "ar": "small-suction-ar.glb",
+      "chart": {
+        "lengthCm": 13.4
+      }
+    },
+    {
+      "id": "medium",
+      "label": "Medium",
+      "base": "suction",
+      "model": "medium-suction.kkm",
+      "ar": "medium-suction-ar.glb",
+      "chart": {
+        "lengthCm": 15.3
+      }
+    },
+    {
+      "id": "large",
+      "label": "Large",
+      "base": "suction",
+      "model": "large-suction.kkm",
+      "ar": "large-suction-ar.glb",
+      "chart": {
+        "lengthCm": 17.7
+      }
+    }
+  ],
+  "bases": [
+    {
+      "id": "suction",
+      "label": "Suction cup base"
+    }
+  ]
+}

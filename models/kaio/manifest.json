@@ -40,7 +40,7 @@
       "model": "small-flat.kkm",
       "ar": "small-flat-ar.glb",
       "chart": {
-        "lengthCm": 19.8
+        "lengthCm": 19.9
       }
     },
     {
@@ -100,7 +100,7 @@
       "model": "xlarge-flat.kkm",
       "ar": "xlarge-flat-ar.glb",
       "chart": {
-        "lengthCm": 30.3
+        "lengthCm": 30.4
       }
     },
     {
@@ -110,7 +110,7 @@
       "model": "xlarge-machine.kkm",
       "ar": "xlarge-machine-ar.glb",
       "chart": {
-        "lengthCm": 30.3
+        "lengthCm": 30.4
       }
     }
   ],

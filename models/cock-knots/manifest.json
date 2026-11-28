@@ -1,8 +1,28 @@
 {
   "name": "COCK KNOTS",
   "color": "#7A48E8",
-  "defaultSize": "cyber",
+  "defaultSize": "bondage",
   "sizes": [
+    {
+      "id": "bondage",
+      "label": "Bondage",
+      "base": "standard",
+      "model": "bondage-standard.kkm",
+      "ar": "bondage-standard-ar.glb",
+      "chart": {
+        "lengthCm": 8.7
+      }
+    },
+    {
+      "id": "bondage",
+      "label": "Bondage",
+      "base": "well",
+      "model": "bondage-well.kkm",
+      "ar": "bondage-well-ar.glb",
+      "chart": {
+        "lengthCm": 8.7
+      }
+    },
     {
       "id": "cyber",
       "label": "Cyber",

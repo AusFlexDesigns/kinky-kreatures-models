@@ -1,17 +1,21 @@
 {
-  "name": "The Black Lotus",
-  "color": "#7A48E8",
-  "defaultSize": "main",
-  "sizes": [
-    {
-      "id": "main",
-      "label": "One size",
-      "model": "main.kkm",
-      "ar": "main-ar.glb",
-      "chart": {
-        "lengthCm": 13.9
-      }
-    }
-  ],
-  "bases": []
+ "name": "The Black Lotus",
+ "color": "#7A48E8",
+ "defaultSize": "main",
+ "sizes": [
+  {
+   "id": "main",
+   "label": "One size",
+   "model": "main.kkm",
+   "ar": "main-ar.glb",
+   "chart": {
+    "lengthCm": 13.9
+   }
+  }
+ ],
+ "bases": [],
+ "view": {
+  "azimuth": 0,
+  "elevation": 90
+ }
 }

@@ -1,0 +1,26 @@
+{
+ "name": "Soda or Monster Drink Can",
+ "color": "#7A48E8",
+ "defaultSize": "soda",
+ "sizes": [
+  {
+   "id": "soda",
+   "label": "Soda",
+   "model": "soda.kkm",
+   "ar": "soda-ar.glb",
+   "chart": {
+    "lengthCm": 11.5
+   }
+  },
+  {
+   "id": "monster",
+   "label": "Monster",
+   "model": "monster.kkm",
+   "ar": "monster-ar.glb",
+   "chart": {
+    "lengthCm": 15.7
+   }
+  }
+ ],
+ "bases": []
+}
